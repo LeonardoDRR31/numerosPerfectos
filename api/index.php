@@ -6,7 +6,7 @@
     <title>Numeros Primos</title>
     <?php
     echo "1, 3, 5, 7, 9 , 11, 13, 17, 21, 23";
-    >
+    ?>
 </head>
 <body>
     
