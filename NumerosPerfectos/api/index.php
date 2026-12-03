@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Numeros perfectos</title>
+    <title>Numeros Primos</title>
     <?php
     echo "1, ";
     echo "3, ";
