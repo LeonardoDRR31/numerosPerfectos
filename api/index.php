@@ -1,14 +1,36 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Numeros Primos</title>
-    <?php
-    echo "1, 3, 5, 7, 9 , 11, 13, 17, 21, 23";
-    ?>
-</head>
-<body>
-    
-</body>
-</html>
+<?php
+
+function esPrimo(int $numero): bool {
+    if ($numero < 2) {
+        return false;
+    }
+    if ($numero === 2) {
+        return true;
+    }
+    if ($numero % 2 === 0) {
+        return false;
+    }
+
+    $limite = (int) sqrt($numero);
+    for ($i = 3; $i <= $limite; $i += 2) {
+        if ($numero % $i === 0) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+$primos = [];
+$candidato = 2;
+
+while (count($primos) < 10) {
+    if (esPrimo($candidato)) {
+        $primos[] = $candidato;
+    }
+    $candidato++;
+}
+
+
+echo implode(", ", $primos) . PHP_EOL;
+
